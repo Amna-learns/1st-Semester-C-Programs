@@ -6,9 +6,8 @@ I'm a 1st semester student learning C programming.
 This repository has my practice programs.
 
 Programs I have learned:
-- Basic Programs (Calculator, Temperature, Division)
-- If-Else Programs (Grade, Alphabet, Largest Number)
-- Loops (For Loop, While Loop)
+- Basic Programs (Calculator, Temperature, Division, etc.)
+- If-Else Programs
 - Loop control system
 - Functions and Recursion
 - Pointers
