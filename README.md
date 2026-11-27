@@ -3,7 +3,7 @@ Hi, I'm Amna! 👋
 Welcome to my GitHub!
 
 I'm a 1st semester student learning C programming.
-This repository has my practice programs from my 1st semester.
+This repository has my practice programs.
 
 Programs I have learned:
 - Basic Programs (Calculator, Temperature, Division)
@@ -11,4 +11,4 @@ Programs I have learned:
 - Loops (For Loop, While Loop)
 
 I'm learning step by step, one program at a time.
-Thank you for visiting my profile
+Thank you for visiting my profile!
