@@ -9,6 +9,9 @@ Programs I have learned:
 - Basic Programs (Calculator, Temperature, Division)
 - If-Else Programs (Grade, Alphabet, Largest Number)
 - Loops (For Loop, While Loop)
-
+- Loop control system
+- Functions and Recursion
+- Pointers
+  
 I'm learning step by step, one program at a time.
 Thank you for visiting my profile!
